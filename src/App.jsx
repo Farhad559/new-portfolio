@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar";
-
+import Hero from "./sections/Hero";
 function App() {
   const [theme, setTheme] = useState("dark");
 
@@ -15,6 +15,7 @@ function App() {
   return (
     <>
       <Navbar theme={theme} toggle={toggle} />
+      <Hero />
     </>
   );
 }
