@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
+import Skills from "./sections/Skills";
 function App() {
   const [theme, setTheme] = useState("dark");
 
@@ -18,6 +19,7 @@ function App() {
       <Navbar theme={theme} toggle={toggle} />
       <Hero />
       <About />
+      <Skills />
     </>
   );
 }
