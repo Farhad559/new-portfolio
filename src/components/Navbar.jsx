@@ -50,6 +50,12 @@ const Navbar = ({ theme, toggle }) => {
             </div>
             <button
               onClick={toggle}
+              className="hidden xl:flex bg-(--bg3) border border-(--border) rounded-lg w-9 h-9 items-center justify-center"
+            >
+              {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
+            </button>
+            <button
+              onClick={toggle}
               className="xl:hidden bg-(--bg3) border border-(--border) rounded-lg w-9 h-9 flex items-center justify-center"
             >
               {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
