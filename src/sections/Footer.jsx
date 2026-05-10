@@ -6,15 +6,13 @@ const Footer = () => {
         <div className="max-w-275 mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           {/* Logo */}
           <span className="font-[Syne] font-bold text-lg grad">
-            {"<Alex.dev />"}
+            {"<Farhad.Nuri />"}
           </span>
 
           {/* copyrights */}
           <p className="text-sm text-(--text2) text-center">
-            © {year} Alex Chen • Developed By{" "}
-            <a href="https://uicode.in" className="text-white">
-              UICode
-            </a>
+            © {year} Farhad Nuri 
+
           </p>
 
           {/* Social Links */}
